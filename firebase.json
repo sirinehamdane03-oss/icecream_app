@@ -1,0 +1,55 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "icecream-1255a",
+          "appId": "1:1095271934064:android:ebaf009b55481265f86cb5",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "icecream-1255a",
+          "appId": "1:1095271934064:ios:e3ebdc3f3f34ad84f86cb5",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "icecream-1255a",
+          "appId": "1:1095271934064:ios:e3ebdc3f3f34ad84f86cb5",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "icecream-1255a",
+          "configurations": {
+            "android": "1:1095271934064:android:ebaf009b55481265f86cb5",
+            "ios": "1:1095271934064:ios:e3ebdc3f3f34ad84f86cb5",
+            "macos": "1:1095271934064:ios:e3ebdc3f3f34ad84f86cb5",
+            "web": "1:1095271934064:web:6935c43b371ab7bef86cb5",
+            "windows": "1:1095271934064:web:f3656bffc92629ebf86cb5"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
